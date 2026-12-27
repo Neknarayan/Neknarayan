@@ -119,8 +119,8 @@
     </td>
   </tr>
   <tr>
-    <td width="50%" valign="top">
-      <h3>🔐 <a href="https://github.com/Neknarayan/login-form">Interactive Authentication Interface</a></h3>
+  <td width="50%" valign="top">
+      <h3>🔐 <a href="https://github.com/Neknarayan/Portfolio_project1">My Basic Portfolio</a></h3>
       <p><strong>Frontend Authentication Component</strong></p>
       <p>A modern, responsive user authentication card designed with clean semantic markup and intuitive UX patterns.</p>
       <ul>
@@ -133,17 +133,18 @@
       </p>
     </td>
     <td width="50%" valign="top">
-      <h3>🎨 <a href="https://github.com/Neknarayan/flags-html-css">CSS Flags - Geometric Flag Recreations</a></h3>
-      <p><strong>CSS Art & Geometric Layout Exploration</strong></p>
-      <p>Pixel-accurate recreation of national flags crafted entirely using pure semantic HTML and CSS without raster images.</p>
-      <ul>
-        <li><strong>CSS Modeling</strong>: Utilizes modern CSS positioning, pseudo-elements, and box-sizing.</li>
-        <li><strong>Precision</strong>: Strict adherence to proportions, color specifications, and visual symmetry.</li>
-      </ul>
-      <p>
-        <img src="https://img.shields.io/badge/HTML5-E34F26?style=flat-square&logo=html5&logoColor=white" />
-        <img src="https://img.shields.io/badge/CSS3-1572B6?style=flat-square&logo=css3&logoColor=white" />
-      </p>
-    </td>
-  </tr>
+  <h3>🔐 <a href="https://github.com/Neknarayan/login-form">Login Form</a></h3>
+  <p><strong>Frontend Development | User Authentication UI</strong></p>
+  <p>A clean and responsive login form interface designed with HTML and CSS, focusing on modern styling, intuitive layout, and user-friendly interactions.</p>
+  <ul>
+    <li><strong>Responsive Design</strong>: Adapts to different screen sizes and devices.</li>
+    <li><strong>Modern UI</strong>: Clean layout with well-styled input fields and buttons.</li>
+    <li><strong>User Experience</strong>: Simple form structure with intuitive visual elements.</li>
+  </ul>
+  <p>
+    <img src="https://img.shields.io/badge/HTML5-E34F26?style=flat-square&logo=html5&logoColor=white" />
+    <img src="https://img.shields.io/badge/CSS3-1572B6?style=flat-square&logo=css3&logoColor=white" />
+  </p>
+</td>
+</tr>
 </table>
